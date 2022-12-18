@@ -36,6 +36,9 @@ nodecg/
   |  └nodecg.json
   |  └rtainjapan-layouts.json
   :
+  |-index.js
+  |-package.json
+  :
 ```
 
 - cfgのjsonの定義内容はそれぞれ以下を参照
