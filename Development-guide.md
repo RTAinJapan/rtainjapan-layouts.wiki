@@ -55,6 +55,8 @@ npm run start
 node ../../index.js
 ```
 
+不足しているconfigがある場合はこの時点でエラーになったり、warnログが表示される。
+
 # RTA in Japanレイアウトのビルド
 - rtainjapan-layoutsのディレクトリで以下を実行。以降は差分を検知して自動ビルドしてくれる。
 
