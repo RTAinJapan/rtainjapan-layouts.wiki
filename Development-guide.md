@@ -49,6 +49,11 @@ nodecg/
 ```shell
 npm run start
 ```
+- エディタでrtainjapan-layoutsのディレクトリを開いてる場合は、以下のように起動するのもあり
+
+```shell
+node ../../index.js
+```
 
 # RTA in Japanレイアウトのビルド
 - rtainjapan-layoutsのディレクトリで以下を実行。以降は差分を検知して自動ビルドしてくれる。
