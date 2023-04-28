@@ -7,7 +7,7 @@
 ```json
 {
 	"googleApiKey": "",
-	"commentatorSheet": "
+	"commentatorSheet": "",
 	"preventVideoStop": false,
 	"donationEnabled": false,
 	"isOnsite": true,
@@ -15,10 +15,10 @@
 		"targetWords": [
 			"#rtainjapan"
 		],
-		"consumerKey": "
-		"consumerSecret": "
-		"accessToken": "
-		"accessTokenSecret": "
+		"consumerKey": "",
+		"consumerSecret": "",
+		"accessToken": "",
+		"accessTokenSecret": "",
 	},
 	"twitch": {
 		"channelName": "",
