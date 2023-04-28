@@ -46,6 +46,13 @@ nodecg/
   - [rtainjapan-layouts.json](https://github.com/RTAinJapan/rtainjapan-layouts/blob/master/configschema.json)
 - nodecg、rtainjapan-layoutsそれぞれで`npm install` を実行
 
+# RTA in Japanレイアウトのビルド
+- rtainjapan-layoutsのディレクトリで以下を実行。以降は差分を検知して自動ビルドしてくれる。
+
+```shell
+npm run dev
+```
+
 # NodeCG起動
 - nodecgのディレクトリで以下を実行
 
@@ -59,10 +66,3 @@ node ../../index.js
 ```
 
 不足しているconfigがある場合はこの時点でエラーになったり、warnログが表示される。
-
-# RTA in Japanレイアウトのビルド
-- rtainjapan-layoutsのディレクトリで以下を実行。以降は差分を検知して自動ビルドしてくれる。
-
-```shell
-npm run dev
-```
